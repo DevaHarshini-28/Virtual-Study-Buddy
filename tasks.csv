@@ -1,0 +1,11 @@
+id,date,subject,topic,due_date,est_hours,difficulty,status,done_hours
+f20a3edd,2025-10-30,Math,Differential Equations,2025-11-02,2.0,4,in_progress,1.0
+1bb9e2c6,2025-10-31,Physics,Gravitation,2025-11-03,3.0,5,in_progress,4.0
+db283143,2025-11-06,Chemistry,Alkanes-Group1,2025-11-10,3.0,3,in_progress,2.0
+9812c467,2025-11-06,Math,Integration,2025-11-09,3.0,4,in_progress,4.0
+aa4db03e,2025-12-06,Physics,Kinematics ,2025-12-09,4.0,3,in_progress,2.0
+c7c95e58,2025-11-20,CS,OOPs,2025-12-09,6.0,4,in_progress,5.0
+10bee3f2,2025-11-04,English,Essay Writing ,2025-12-09,2.0,2,done,2.0
+12c25487,2025-12-10,Math,Algebra,2025-12-15,2.3,2,done,2.0
+dec4b88a,2025-12-10,DBMS,Normalization,2025-12-13,7.0,4,in_progress,5.0
+391775ac,2025-12-11,Data Structures,Arrays,2025-12-14,3.0,2,in_progress,2.0
